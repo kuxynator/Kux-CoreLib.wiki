@@ -17,4 +17,4 @@ end
 This not only saves lines of code, but also the effort of thinking. Using set_1 shows that you have thought through your code. 💪
 
 alias: set_2, set_3, ... set_9  
-see also: [set_n]()
+see also: [set_n](set_n)
