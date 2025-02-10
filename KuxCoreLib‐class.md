@@ -1,3 +1,3 @@
-# class `KuxCoreLib` 
+## class `KuxCoreLib` 
 
 (placeholder)
