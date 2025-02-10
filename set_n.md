@@ -1,4 +1,4 @@
-*set_n* is the extension of [set_1]()  
+*set_n* is the extension of [set_1](set_1)  
 it stores all return values in the variables _1 to _9. This allows multiple return values to be processed efficiently without temporary local variables.
 
 ```
